@@ -1,0 +1,12 @@
+[package]
+name = "netlock_setup"
+version = "1.0.0"
+edition = "2021"
+description = "NetLock PC standalone Windows installer"
+
+[profile.release]
+opt-level = "z"
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+strip = true
